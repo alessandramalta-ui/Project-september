@@ -1,0 +1,20 @@
+Package: project_sept
+Title: Comparison of Batch Effect Correction Methods
+Version: 0.1.0
+Author:  person("Alessandra", "Malta", email = "alessandra.malta@example.com", role = c("aut", "cre"))
+Description: Questo pacchetto contiene le funzioni sviluppate per l'analisi di bioinformatica del progetto "project_sept". L'obiettivo principale è confrontare due approcci per la gestione dell'effetto batch: la pre-correzione con ComBat-seq e l'inclusione nel modello statistico di DESeq2.
+License: GPL-3
+Imports: 
+AnnotationHub, 
+GenomicFeatures, 
+txdbmaker, 
+biomaRt, 
+limma,
+GEOquery, 
+ggplot2, 
+DESeq2, 
+sva, 
+pheatmap, 
+GenomicRanges, 
+reshape2, 
+IRanges
